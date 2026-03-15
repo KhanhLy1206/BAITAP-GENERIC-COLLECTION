@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI5\\Bai5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{347C1FCF-D4F0-4A0E-B30B-B477E5DF9C3C}|Bai5\\Bai5.csproj|d:\\ki6\\csharp\\baitap collection\\bai5\\bai5\\bai5\\bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347C1FCF-D4F0-4A0E-B30B-B477E5DF9C3C}|Bai5\\Bai5.csproj|solutionrelative:bai5\\bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bai5.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI5\\Bai5\\Bai5\\Bai5.cs",
+              "RelativeDocumentMoniker": "Bai5\\Bai5.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI5\\Bai5\\Bai5\\Bai5.cs",
+              "RelativeToolTip": "Bai5\\Bai5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:09:57.786Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI11\\Bai11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC72871E-78CD-4D63-8D1F-794E65BF6A8E}|Bai11\\Bai11.csproj|d:\\ki6\\csharp\\baitap collection\\bai11\\bai11\\bai11\\bai11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC72871E-78CD-4D63-8D1F-794E65BF6A8E}|Bai11\\Bai11.csproj|solutionrelative:bai11\\bai11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC72871E-78CD-4D63-8D1F-794E65BF6A8E}|Bai11\\Bai11.csproj|d:\\ki6\\csharp\\baitap collection\\bai11\\bai11\\bai11\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC72871E-78CD-4D63-8D1F-794E65BF6A8E}|Bai11\\Bai11.csproj|solutionrelative:bai11\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI11\\Bai11\\Bai11\\Student.cs",
+              "RelativeDocumentMoniker": "Bai11\\Student.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI11\\Bai11\\Bai11\\Student.cs",
+              "RelativeToolTip": "Bai11\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:09:10.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bai11.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI11\\Bai11\\Bai11\\Bai11.cs",
+              "RelativeDocumentMoniker": "Bai11\\Bai11.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP COLLECTION\\BAI11\\Bai11\\Bai11\\Bai11.cs*",
+              "RelativeToolTip": "Bai11\\Bai11.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:08:52.277Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

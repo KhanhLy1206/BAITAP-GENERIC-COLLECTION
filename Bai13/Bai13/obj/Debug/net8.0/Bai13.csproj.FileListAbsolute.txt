@@ -1,0 +1,14 @@
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\bin\Debug\net8.0\Bai13.exe
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\bin\Debug\net8.0\Bai13.deps.json
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\bin\Debug\net8.0\Bai13.runtimeconfig.json
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\bin\Debug\net8.0\Bai13.dll
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\bin\Debug\net8.0\Bai13.pdb
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.GeneratedMSBuildEditorConfig.editorconfig
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.AssemblyInfoInputs.cache
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.AssemblyInfo.cs
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.csproj.CoreCompileInputs.cache
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.dll
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\refint\Bai13.dll
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.pdb
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\Bai13.genruntimeconfig.cache
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI13\Bai13\Bai13\obj\Debug\net8.0\ref\Bai13.dll

@@ -1,0 +1,14 @@
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\bin\Debug\net8.0\Bai18.exe
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\bin\Debug\net8.0\Bai18.deps.json
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\bin\Debug\net8.0\Bai18.runtimeconfig.json
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\bin\Debug\net8.0\Bai18.dll
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\bin\Debug\net8.0\Bai18.pdb
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.GeneratedMSBuildEditorConfig.editorconfig
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.AssemblyInfoInputs.cache
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.AssemblyInfo.cs
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.csproj.CoreCompileInputs.cache
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.dll
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\refint\Bai18.dll
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.pdb
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\Bai18.genruntimeconfig.cache
+D:\KI6\CSHARP\BAITAP COLLECTION\BAI18\Bai18\Bai18\obj\Debug\net8.0\ref\Bai18.dll
